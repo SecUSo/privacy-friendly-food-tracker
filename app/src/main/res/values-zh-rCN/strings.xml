@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="next">下个</string>
+    <string name="about_affiliation">隶属于</string>
+    <string name="action_about">关于</string>
+    <string name="save">保存</string>
+    <string name="about_author_contributors">及贡献者们.</string>
+    <string name="slide1_heading">欢迎！</string>
+    <string name="pref_example_summary">示例摘要</string>
+    <string name="version_number">%s</string>
+    <string name="navigation_drawer_close">关闭导航抽屉</string>
+</resources>
